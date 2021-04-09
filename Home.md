@@ -4,5 +4,5 @@ the basic idea of the level layout:
 ![](https://github.com/JohnPHealy/vision-walkercao21/blob/main/Vision%20Game/Images/Screenshot%20(183).png)
 
 ideas of player flashlight:
-https://github.com/JohnPHealy/vision-walkercao21/blob/main/Vision%20Game/Images/Screenshot%20(182).png
+![](https://github.com/JohnPHealy/vision-walkercao21/blob/main/Vision%20Game/Images/Screenshot%20(182).png)
 

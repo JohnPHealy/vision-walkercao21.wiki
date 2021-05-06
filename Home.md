@@ -27,3 +27,6 @@ To add a sense of danger I added an enemy ai who will follow the player around t
 On the level, I have added a wall that will block the players way to a new room. to move it you need to find a pressure plate that will lower the wall out of the way using code. I also added a door the has to be open with a key that would be found around the map. when the player finds the key the player uses the E key to take it and open the door when they are close to it where it will open with an animation. 
 
 I also made the main menu screen with control options so the player can see what the controls are in-game. if the player finds the end of the level I also added an end screen to trigger when they hit a box collider.
+
+Final game layout:
+![](https://github.com/JohnPHealy/vision-walkercao21/blob/main/Vision%20Game/Images/Screenshot%20(213).png)

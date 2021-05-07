@@ -1,3 +1,6 @@
+Link to the game:
+https://walkercao.itch.io/stalking
+
 Materials used:
 https://assetstore.unity.com/packages/2d/textures-materials/stone/stone-cliff-texture-66497
 https://assetstore.unity.com/packages/2d/textures-materials/water/stylize-water-texture-153577
